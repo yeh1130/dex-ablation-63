@@ -16,7 +16,7 @@ python -m pip install -r requirements.txt
 python prepare.py --download
 ```
 
-仓库内含 Wuji 手部模型、网格、转笔参考片段及其索引。`prepare.py` 校验 63 项训练配置、40 个转笔片段和 Hand2 方块所用的[官方参考文件](https://github.com/CumulusAlpha/Dex-Supermimic/releases/download/pretrained-wuji-v2/model_hand2_reorient_8000.pt)。参考文件用于核对 Hand2 的 193 维输入布局，训练从随机初始化开始。离线运行时，可把文件放在 `references/model_hand2_reorient_8000.pt`，执行 `python prepare.py` 校验 SHA-256。
+仓库内含手部模型定义、转笔片段索引和原始文件的 SHA-256 清单。首次执行 `python prepare.py --download` 会从 [Dex 固定版本](https://github.com/CumulusAlpha/Dex-Supermimic/tree/64284e1c6171bcc4c636adf3fb877184fb3229fe) 获取 97 个网格和纹理文件，从 [Wuji 固定版本](https://github.com/wuji-technology/wuji-mjlab/releases/tag/v2026.10.22) 获取 40 个转笔片段，并下载 Hand2 参考文件。总下载量约 380 MB。已有文件会先校验，校验失败时会停止，避免覆盖本地修改。`prepare.py` 校验 63 项训练配置、40 个转笔片段和 Hand2 方块所用的[官方参考文件](https://github.com/CumulusAlpha/Dex-Supermimic/releases/download/pretrained-wuji-v2/model_hand2_reorient_8000.pt)。参考文件用于核对 Hand2 的 193 维输入布局，训练从随机初始化开始。离线运行时，需预先按 `experiment.sha256` 中的路径放好上述仿真资源，将参考文件放在 `references/model_hand2_reorient_8000.pt`，然后用 `python prepare.py` 进行本地校验。
 
 ## 方法与训练配置
 

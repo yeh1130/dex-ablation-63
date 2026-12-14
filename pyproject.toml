@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dex-ablation-63"
+version = "1.0.0"
+description = "Dex hand world model training and paired simulator evaluation"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.4.2", "torch==2.10.0", "warp-lang==1.14.0",
+  "mujoco==3.11.0", "mujoco-warp==3.11.0", "mjlab==1.6.0",
+  "tyro==1.0.8", "cloudpickle==3.1.2", "tensorboard==2.20.0",
+  "onnx==1.20.1", "wandb==0.25.0", "viser==1.0.29",
+  "wuji-description==0.1.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["dex_hand/src"]
+
+[tool.setuptools.package-data]
+dex_supermimic = [
+  "assets/resources/**/*", "tasks/dex_reorient/LICENSE", "tasks/dex_reorient/NOTICE",
+  "tasks/pen_spin/LICENSE", "tasks/pen_spin/NOTICE", "tasks/pen_spin/data/**/*"
+]

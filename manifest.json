@@ -1,0 +1,516 @@
+{
+  "tasks": [
+    "hand1-reorient",
+    "hand2-reorient",
+    "hand2-pen-spin"
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "S0",
+    "S1",
+    "E0",
+    "E1",
+    "M0",
+    "M1",
+    "B0"
+  ],
+  "training": [
+    {
+      "id": "hand1-reorient_S0_s42",
+      "task": "hand1-reorient",
+      "arm": "S0",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_E0_s42",
+      "task": "hand2-reorient",
+      "arm": "E0",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M1_s42",
+      "task": "hand2-pen-spin",
+      "arm": "M1",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_B0_s42",
+      "task": "hand2-reorient",
+      "arm": "B0",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand1-reorient_M0_s42",
+      "task": "hand1-reorient",
+      "arm": "M0",
+      "seed": 42
+    },
+    {
+      "id": "hand2-pen-spin_S1_s42",
+      "task": "hand2-pen-spin",
+      "arm": "S1",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_B0_s42",
+      "task": "hand1-reorient",
+      "arm": "B0",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_S1_s42",
+      "task": "hand2-reorient",
+      "arm": "S1",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E0_s42",
+      "task": "hand2-pen-spin",
+      "arm": "E0",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_E1_s42",
+      "task": "hand1-reorient",
+      "arm": "E1",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_M1_s42",
+      "task": "hand2-reorient",
+      "arm": "M1",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_B0_s42",
+      "task": "hand2-pen-spin",
+      "arm": "B0",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_S1_s42",
+      "task": "hand1-reorient",
+      "arm": "S1",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_E1_s42",
+      "task": "hand2-reorient",
+      "arm": "E1",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M0_s42",
+      "task": "hand2-pen-spin",
+      "arm": "M0",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_M1_s42",
+      "task": "hand1-reorient",
+      "arm": "M1",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_M0_s42",
+      "task": "hand2-reorient",
+      "arm": "M0",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E1_s42",
+      "task": "hand2-pen-spin",
+      "arm": "E1",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_E0_s42",
+      "task": "hand1-reorient",
+      "arm": "E0",
+      "seed": 42
+    },
+    {
+      "id": "hand2-reorient_S0_s42",
+      "task": "hand2-reorient",
+      "arm": "S0",
+      "seed": 42,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_S0_s42",
+      "task": "hand2-pen-spin",
+      "arm": "S0",
+      "seed": 42
+    },
+    {
+      "id": "hand1-reorient_S0_s43",
+      "task": "hand1-reorient",
+      "arm": "S0",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_E0_s43",
+      "task": "hand2-reorient",
+      "arm": "E0",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M1_s43",
+      "task": "hand2-pen-spin",
+      "arm": "M1",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_M0_s43",
+      "task": "hand1-reorient",
+      "arm": "M0",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_B0_s43",
+      "task": "hand2-reorient",
+      "arm": "B0",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_S1_s43",
+      "task": "hand2-pen-spin",
+      "arm": "S1",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_B0_s43",
+      "task": "hand1-reorient",
+      "arm": "B0",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_S1_s43",
+      "task": "hand2-reorient",
+      "arm": "S1",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E0_s43",
+      "task": "hand2-pen-spin",
+      "arm": "E0",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_E1_s43",
+      "task": "hand1-reorient",
+      "arm": "E1",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_M1_s43",
+      "task": "hand2-reorient",
+      "arm": "M1",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_B0_s43",
+      "task": "hand2-pen-spin",
+      "arm": "B0",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_S1_s43",
+      "task": "hand1-reorient",
+      "arm": "S1",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_E1_s43",
+      "task": "hand2-reorient",
+      "arm": "E1",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M0_s43",
+      "task": "hand2-pen-spin",
+      "arm": "M0",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_M1_s43",
+      "task": "hand1-reorient",
+      "arm": "M1",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_M0_s43",
+      "task": "hand2-reorient",
+      "arm": "M0",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E1_s43",
+      "task": "hand2-pen-spin",
+      "arm": "E1",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_E0_s43",
+      "task": "hand1-reorient",
+      "arm": "E0",
+      "seed": 43
+    },
+    {
+      "id": "hand2-reorient_S0_s43",
+      "task": "hand2-reorient",
+      "arm": "S0",
+      "seed": 43,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_S0_s43",
+      "task": "hand2-pen-spin",
+      "arm": "S0",
+      "seed": 43
+    },
+    {
+      "id": "hand1-reorient_S0_s44",
+      "task": "hand1-reorient",
+      "arm": "S0",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_E0_s44",
+      "task": "hand2-reorient",
+      "arm": "E0",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M1_s44",
+      "task": "hand2-pen-spin",
+      "arm": "M1",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_M0_s44",
+      "task": "hand1-reorient",
+      "arm": "M0",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_B0_s44",
+      "task": "hand2-reorient",
+      "arm": "B0",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_S1_s44",
+      "task": "hand2-pen-spin",
+      "arm": "S1",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_B0_s44",
+      "task": "hand1-reorient",
+      "arm": "B0",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_S1_s44",
+      "task": "hand2-reorient",
+      "arm": "S1",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E0_s44",
+      "task": "hand2-pen-spin",
+      "arm": "E0",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_E1_s44",
+      "task": "hand1-reorient",
+      "arm": "E1",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_M1_s44",
+      "task": "hand2-reorient",
+      "arm": "M1",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_B0_s44",
+      "task": "hand2-pen-spin",
+      "arm": "B0",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_S1_s44",
+      "task": "hand1-reorient",
+      "arm": "S1",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_E1_s44",
+      "task": "hand2-reorient",
+      "arm": "E1",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_M0_s44",
+      "task": "hand2-pen-spin",
+      "arm": "M0",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_M1_s44",
+      "task": "hand1-reorient",
+      "arm": "M1",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_M0_s44",
+      "task": "hand2-reorient",
+      "arm": "M0",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_E1_s44",
+      "task": "hand2-pen-spin",
+      "arm": "E1",
+      "seed": 44
+    },
+    {
+      "id": "hand1-reorient_E0_s44",
+      "task": "hand1-reorient",
+      "arm": "E0",
+      "seed": 44
+    },
+    {
+      "id": "hand2-reorient_S0_s44",
+      "task": "hand2-reorient",
+      "arm": "S0",
+      "seed": 44,
+      "wm_input_dim": 193,
+      "layout_reference_sha256": "269144cc63858d04730f89a856ccadbc9a8a9a7a7961a21f993ff5aee03f1497"
+    },
+    {
+      "id": "hand2-pen-spin_S0_s44",
+      "task": "hand2-pen-spin",
+      "arm": "S0",
+      "seed": 44
+    }
+  ],
+  "paired_evaluations": [
+    {
+      "id": "pair_hand1-reorient_s42",
+      "task": "hand1-reorient",
+      "arm": "pair",
+      "seed": 42
+    },
+    {
+      "id": "pair_hand2-reorient_s42",
+      "task": "hand2-reorient",
+      "arm": "pair",
+      "seed": 42
+    },
+    {
+      "id": "pair_hand2-pen-spin_s42",
+      "task": "hand2-pen-spin",
+      "arm": "pair",
+      "seed": 42
+    },
+    {
+      "id": "pair_hand1-reorient_s43",
+      "task": "hand1-reorient",
+      "arm": "pair",
+      "seed": 43
+    },
+    {
+      "id": "pair_hand2-reorient_s43",
+      "task": "hand2-reorient",
+      "arm": "pair",
+      "seed": 43
+    },
+    {
+      "id": "pair_hand2-pen-spin_s43",
+      "task": "hand2-pen-spin",
+      "arm": "pair",
+      "seed": 43
+    },
+    {
+      "id": "pair_hand1-reorient_s44",
+      "task": "hand1-reorient",
+      "arm": "pair",
+      "seed": 44
+    },
+    {
+      "id": "pair_hand2-reorient_s44",
+      "task": "hand2-reorient",
+      "arm": "pair",
+      "seed": 44
+    },
+    {
+      "id": "pair_hand2-pen-spin_s44",
+      "task": "hand2-pen-spin",
+      "arm": "pair",
+      "seed": 44
+    }
+  ],
+  "max_iterations": 8000,
+  "num_envs": 1024,
+  "hz": 50,
+  "scratch": true,
+  "bank_sizes_cube": {
+    "71": 54,
+    "72": 53,
+    "73": 53
+  },
+  "clips_per_pen_bank": 9,
+  "wm": "26 normalized velocity increments for S/E/M; 52 direct physical increments for B0",
+  "as_weight": {
+    "off": 0,
+    "on": 0.01
+  },
+  "ode_fk": false,
+  "shared_velocity_frame": "palm"
+}
